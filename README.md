@@ -1,5 +1,20 @@
 # Thorne's Dirty Dozen
 
+> ## ✅ TESTED AND TRANSFERRED
+> This repository has been consolidated to the canonical ECHO account.
+> - **New location**: https://github.com/echoomegaprime/thornes-dirty-dozen
+> - **Destination commit**: `01421f764a3846c96c1d0cc0efb5e7121eedb38f`
+> - **Cert Forge certificate**: `cert_c49348c78c2d53dc87b41335100856a7f9e7846a` (`PRODUCTION_READY`)
+> - **GitHub App Suite**: manual receipt (blocked by build #29466) — see
+>   [`.echo/repo-health.md`](https://github.com/echoomegaprime/thornes-dirty-dozen/blob/main/.echo/repo-health.md)
+>   in the new repository
+> - **Transfer date**: 2026-08-11
+> - **🚨 Security note**: this repository shipped with a hardcoded fallback API key
+>   (`echo-omega-prime-thorne-2026`) published in its own git history, and its documented
+>   `export GROQ_API_KEY=...` configuration never actually worked (the code only ever
+>   read three hardcoded local file paths). Both fixed at the new location — see its
+>   `SECURITY.md` before deploying from either copy.
+
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/bobmcwilliams4/thornes-dirty-dozen)
 [![Python](https://img.shields.io/badge/python-3.11+-green.svg)](https://python.org)
 [![License](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
